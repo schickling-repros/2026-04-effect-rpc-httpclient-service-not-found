@@ -1,0 +1,11 @@
+{
+  "name": "rpc-httpclient-repro",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "effect": "3.21.0",
+    "@effect/platform": "0.96.0",
+    "@effect/platform-node": "0.106.0",
+    "@effect/rpc": "0.75.0"
+  }
+}
